@@ -1,4 +1,14 @@
 package org.deposito.dto;
 
-public class UpdateDepositoDTO {
+import lombok.Builder;
+
+import java.util.Date;
+
+@Builder
+public record UpdateDepositoDTO(
+        String descricao,
+        Double valor,
+        Date data,
+        String categoria
+) {
 }
